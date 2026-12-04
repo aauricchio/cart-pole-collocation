@@ -5,7 +5,7 @@ A project for solving the cart-pole control problem using collocation methods.
 ### Installation
 
 ```bash
-git clone [https://github.com/FluffyCodeMonster/cart-pole-collocation](https://github.com/aauricchio/cart-pole-collocation.git)
+git clone https://github.com/aauricchio/cart-pole-collocation.git
 cd cart-pole-collocation
 pip install -r requirements.txt
 ```
