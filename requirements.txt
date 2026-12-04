@@ -1,8 +1,15 @@
+#casadi==3.7.2
+#ipykernel==7.2.0
+#ipython==8.38.0
+#matplotlib==3.10.8
+#matplotlib-inline==0.2.1
+#numpy==2.2.6
+#scipy==1.15.3
 
-casadi==3.7.2
-ipykernel==7.2.0
-ipython==8.38.0
-matplotlib==3.10.8
-matplotlib-inline==0.2.1
-numpy==2.2.6
-scipy==1.15.3
+casadi
+ipykernel
+ipython
+matplotlib
+matplotlib-inline
+numpy
+scipy
